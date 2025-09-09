@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+
+class HW2
+{
+    static void Main()
+    {
+        //Creating Inputs for the Row and Columns
+        Console.Write("Enter row: ");
+        int rows = int.Parse(Console.ReadLine());
+        
+        Console.Write("Enter col: ");
+        int cols = int.Parse(Console.ReadLine());
+
+        
+        List<List<double>> matrix = new List<List<double>>();
+
+        // Input values
+        for (int i = 0; i < rows; i++)
+        {
+            Console.WriteLine($"Row {i + 1}");
+            List<double> row = new List<double>();
+
+            for (int j = 0; j < cols; j++)
+            {
+                Console.Write($"Enter number{j + 1}: ");
+                double num = double.Parse(Console.ReadLine());
+                row.Add(num);
+            }
